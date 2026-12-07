@@ -19,7 +19,6 @@ Java Swing과 TCP Socket으로 구현한 데스크톱 채팅 프로그램입니�
 | `server/src` | 소켓 서버, 요청 처리, DAO, Oracle 연동 |
 | `client/src` | Swing 화면, 네트워크 송수신, 주소·날씨 연동 |
 | `client/emoticons` | 이모티콘 이미지 |
-| `image` | 기반 프로젝트의 화면과 구조 설명 이미지 |
 | `docs/original-readme.md` | 기반 프로젝트에서 제공한 기존 설명 |
 
 Java 21, AWT/Swing, JavaFX 21.0.8, JDBC(Oracle), JSON-java, Thumbnailator를 사용합니다. Maven/Gradle 없이 서버와 클라이언트를 각각 컴파일합니다.
@@ -84,6 +83,6 @@ Pop-Location
 
 ## 기반 프로젝트
 
-기존 Git remote가 가리키는 [hellonayeon/java-chat](https://github.com/hellonayeon/java-chat)을 기반으로 확장한 프로젝트입니다. 기존 문서는 [docs/original-readme.md](docs/original-readme.md)에 보존했습니다. 해당 문서와 `image`의 이미지는 기반 버전의 설명이며 현재 확장 버전과 차이가 있을 수 있습니다.
+기존 Git remote가 가리키는 [hellonayeon/java-chat](https://github.com/hellonayeon/java-chat)을 기반으로 확장한 프로젝트입니다. 기존 문서는 [docs/original-readme.md](docs/original-readme.md)에 보존했습니다. 해당 문서는 기반 버전의 설명이며 현재 확장 버전과 차이가 있을 수 있습니다. 기반 프로젝트의 화면 캡처와 구조 설명 이미지는 이 저장소에서 제외했습니다.
 
 기반 저장소의 GitHub 메타데이터에는 라이선스가 명시되어 있지 않습니다. 이 저장소에 새 라이선스를 부여하지 않았습니다.

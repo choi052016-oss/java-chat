@@ -36,9 +36,7 @@
 
   <br>
   
-  <p align="center">
-     <img src="../image/login-frame.png" width="600" align="center">
-  </p>
+  
   
   <br>
 
@@ -49,9 +47,7 @@
   * 채팅방 목록 출력
 
 <br>
-  <p align="center">
-     <img src="../image/lobby-frame.png" width="800" align="center">
-  </p>
+  
 
 <br>
 
@@ -65,9 +61,7 @@
     * 새로운 채팅 화면 출력
 
      <br>
-       <p align="center">
-          <img src="../image/create-chat-frame.png" width="600" align="center">
-       </p>
+       
     
      <br>
 
@@ -75,17 +69,13 @@
     * 생성된 채팅방 목록들은 로비에서 확인 가능
     
       <br>
-          <p align="center">
-             <img src="../image/chat-room-list.png" width="600" align="center">
-          </p>
+          
       <br>
     
     * 채팅방 목록에서 `채팅방 이름 클릭` 하면, 해당 채팅 화면 출력
     
       <br>
-         <p align="center">
-            <img src="../image/click-chat-room-name.png" width="600" align="center">
-         </p>
+         
        <br>     
 
 
@@ -94,17 +84,13 @@
   * 해당 채팅방에 접속한 사용자 목록 출력
   
     <br>
-       <p align="center">
-          <img src="../image/chat-room-chat.png" width="800" align="center">
-       </p>
+       
     <br>
   
   *   `나가기 버튼 클릭` 하면 채팅창에 퇴장 메시지 출력되고, 사용자 목록 갱신
   
        <br>
-         <p align="center">
-            <img src="../image/exit-btn-click.png" width="600" align="center">
-         </p>
+         
        <br>
   
   
@@ -114,17 +100,13 @@
       * `채팅방 이름1` 목록에서 제거
       
           <br>
-            <p align="center">
-               <img src="../image/remove-chat-room-name.png" width="600" align="center">
-            </p>  
+              
           <br>
       
     * 이미 열려있는 채팅방을 다시 들어가려 할 경우 오류 팝업 출력
   
       <br>
-        <p align="center">
-           <img src="../image/chat-room-reopen-error.png" width="600" align="center">
-        </p>
+        
       <br>
   
 
@@ -168,9 +150,7 @@
     * 흐름도
     
       <br>
-         <p align="center">
-            <img src="../image/string-object-parse.png" width="600" align="center">
-         </p>
+         
        <br>
     
     * 파싱 데이터 테이블
@@ -180,9 +160,7 @@
         `Request` 의 전송 주체는 `Client`,  `Response` 의 전송 주체는 `Server`
     
          <br>
-           <p align="center">
-             <img src="../image/parse-data-table.png" width="1000" align="center">
-           </p>
+           
          <br>
     
       
@@ -416,9 +394,7 @@
     
 
 <br>
-  <p align="center">
-     <img src="../image/server-class-flow.png" width="1000" align="center">
-  </p>
+  
 
 <br>
     
@@ -428,25 +404,19 @@
     * 클라이언트 소켓 연결
     
       <br>
-          <p align="center">
-             <img src="../image/client-socket-connect.png" width="600" align="center">
-          </p>
+          
         <br>
     
     * 사용자 정보 생성 (아이디, 이름 입력 후)
     
       <br>
-        <p align="center">
-           <img src="../image/create-user.png" width="600" align="center">
-        </p>
+        
       <br>
     
     * 새로운 채팅방 생성
     
        <br>
-          <p align="center">
-             <img src="../image/create-chat-room.png" width="600" align="center">
-          </p>
+          
         <br>
 
 
@@ -508,9 +478,7 @@
 * 화면 프레임
 
 <br>
-  <p align="center">
-     <img src="../image/client-view-frame.png" width="1000" align="center">
-  </p>
+  
 <br>
 
 
